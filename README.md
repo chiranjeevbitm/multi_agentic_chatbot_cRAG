@@ -93,3 +93,6 @@ Notes and next steps
 Contact
 -------
 This scaffold was created by Cline — a development assistant. For issues, review logs under multi_agentic_crag/logs/app.log after running the app.
+
+---
+*Maintained by the original creator. Updated for automated project portfolio compilation.*
